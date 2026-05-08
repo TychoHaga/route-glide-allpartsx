@@ -1,0 +1,1 @@
+SELECT public.cleanup_completed_tasks_sql();

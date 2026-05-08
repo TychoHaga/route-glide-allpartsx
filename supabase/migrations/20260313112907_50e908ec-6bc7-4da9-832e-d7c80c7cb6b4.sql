@@ -1,0 +1,1 @@
+SELECT cron.unschedule('cleanup-tasks-after-18-v2');

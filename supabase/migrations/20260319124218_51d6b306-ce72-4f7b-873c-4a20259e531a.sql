@@ -1,0 +1,1 @@
+UPDATE driver_locations SET is_active = true WHERE id = '861458ea-aba7-42de-9d6c-95762538825a';
